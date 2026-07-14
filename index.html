@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tatcha</title>
+
+    <!-- favicon -->
+     <link rel="icon" type="image/png" href="https://i.pinimg.com/1200x/88/e2/8a/88e28af8a7f601de547eb96e560a904c.jpg">
+
+    <!-- tailwind -->
+         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+</head>
+<body>
+    <!-- Header -->
+<header class="bg-gray-50 border-b border-gray-200 ">
+  <div class="max-w-[1400px] mx-auto flex items-center justify-between h-20 px-8">
+
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img src="./tatcha logo.png" alt="Logo" class="h-8">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="hidden md:flex items-center space-x-12">
+      <a href="#" class="text-gray-900 text-lg hover:text-purple-700 transition">
+        Shop
+      </a>
+      <a href="#" class="text-gray-900 text-lg hover:text-purple-700 transition">
+        Our Story
+      </a>
+      <a href="#" class="text-gray-900 text-lg hover:text-purple-700 transition">
+        Ritual Finder
+      </a>
+    </nav>
+
+    <!-- Icons -->
+    <div class="flex items-center space-x-6">
+
+      <!-- User -->
+      <button class="hover:text-purple-700">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none"
+          viewBox="0 0 24 24" stroke-width="1.5"
+          stroke="currentColor" class="w-6 h-6">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M15.75 6.75a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a7.5 7.5 0 1115 0" />
+        </svg>
+      </button>
+
+      <!-- Search -->
+      <button class="hover:text-purple-700">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none"
+          viewBox="0 0 24 24" stroke-width="1.5"
+          stroke="currentColor" class="w-6 h-6">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M21 21l-4.35-4.35m1.35-5.15a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z" />
+        </svg>
+      </button>
+
+      <!-- Cart -->
+      <button class="hover:text-purple-700">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none"
+          viewBox="0 0 24 24" stroke-width="1.5"
+          stroke="currentColor" class="w-6 h-6">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M3 4.5h2l2.2 10.5h9.6L19 6H6.2M9 19.5a.75.75 0 100 1.5.75.75 0 000-1.5zm7.5 0a.75.75 0 100 1.5.75.75 0 000-1.5z" />
+        </svg>
+      </button>
+
+    </div>
+
+  </div>
+</header>
+
+<!-- banner -->
+
+<section
+  class="relative h-screen bg-cover bg-center"
+  style="background-image: url('https://tatcha.com/cdn/shop/files/MatchaFoam-Hero-Desktop-1920x960.jpg?v=1781541673&width=1920');"
+>
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/20"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 max-w-7xl mx-auto h-full flex items-center justify-between px-16">
+
+    <!-- Left Content -->
+    <div class="text-white max-w-xl">
+      <p class="uppercase tracking-[5px] text-md mb-6">
+        New Matcha Foam Cleanse
+      </p>
+
+      <h1 class="text-5xl font-serif leading-tight mb-8">
+        Whisk Away <br>
+        Impurities
+      </h1>
+
+      <p class="text-md leading-9 mb-10">
+        Our new gel cleanser lathers into an ultra-fine foam to
+        decongest pores and reduce excess oil without stripping skin.
+      </p>
+
+      <button
+        class="bg-white text-black px-10 py-2 rounded-full text-sm hover:bg-gray-200 transition mx-20">
+        Shop Now
+      </button>
+    </div>
+
+  
+  </div>
+</section>
+
+
+
+<!-- best seller -->
+
+<section class="py-12 bg-white">
+
+    <!-- Heading -->
+    <div class="px-12 mb-10">
+        <div class="flex gap-8">
+            <h2 class="text-4xl font-serif">Bestsellers</h2>
+            <h2 class="text-4xl font-serif text-gray-300">New</h2>
+        </div>
+    </div>
+
+    <!-- Products -->
+    <div class="flex justify-center gap-6 flex-wrap">
+
+        <!-- Card 1 -->
+        <div class="w-[280px] border border-gray-200">
+
+            <div class="relative h-[360px] bg-gray-100 flex justify-center items-center">
+
+                <span class="absolute top-4 left-4 bg-white text-xs px-2 py-1">
+                    BESTSELLER
+                </span>
+
+                <img src="https://prettycosmo.com/cdn/shop/files/51RFfDtchYL._SL1500.jpg?v=1702627961&width=1024" class="w-65 hover:scale-105 duration-300">
+            </div>
+
+            <div class="p-4">
+
+                <div class="flex gap-2 flex-wrap mb-3">
+                    <span class="border rounded-full px-3 py-1 text-xs">Full Size</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Gratitude</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Refill</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Mini</span>
+                </div>
+
+                <h3 class="text-xl font-semibold">
+                    The Dewy Skin Cream
+                </h3>
+
+                <p class="text-gray-600 text-sm mt-2">
+                    Rich Line-Plumping Moisturizer
+                </p>
+
+                <p class="mt-3 text-lg font-medium">$74</p>
+
+            </div>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="w-[280px] border border-gray-200">
+
+            <div class="relative h-[360px] bg-gray-100 flex justify-center items-center">
+
+                <span class="absolute top-4 left-4 bg-white text-xs px-2 py-1">
+                    BESTSELLER
+                </span>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLvgN_JWDzeZg4_ckV_CX6IfsAbl7PPk-P7Sh5TQgrfw&s" class="w-65 hover:scale-105 duration-300">
+            </div>
+
+            <div class="p-4">
+
+                <div class="flex gap-2 flex-wrap mb-3">
+                    <span class="border rounded-full px-3 py-1 text-xs">Full Size</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Gratitude</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Refill</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Mini</span>
+                </div>
+
+                <h3 class="text-xl font-semibold">
+                    The Water Cream
+                </h3>
+
+                <p class="text-gray-600 text-sm mt-2">
+                    Lightweight Pore-Refining Moisturizer
+                </p>
+
+                <p class="mt-3 text-lg font-medium">$74</p>
+
+            </div>
+
+        </div>
+
+        <!-- Card 3 -->
+        <div class="w-[280px] border border-gray-200">
+
+            <div class="relative h-[360px] bg-gray-100 flex justify-center items-center">
+
+                <span class="absolute top-4 left-4 bg-white text-xs px-2 py-1">
+                    BESTSELLER
+                </span>
+
+                <img src="https://distausa.com/cdn/shop/files/41T06AatoDS_42767e30-927a-4762-b172-f6368cd7d010_1024x.jpg?v=1773340754" class="w-65 hover:scale-105 duration-300">
+            </div>
+
+            <div class="p-4">
+
+                <div class="flex gap-2 flex-wrap mb-3">
+                    <span class="border rounded-full px-3 py-1 text-xs">Full Size</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Gratitude</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Mini</span>
+                </div>
+
+                <h3 class="text-xl font-semibold">
+                    The Rice Wash
+                </h3>
+
+                <p class="text-gray-600 text-sm mt-2">
+                    Soft Cream Cleanser
+                </p>
+
+                <p class="mt-3 text-lg font-medium">$40</p>
+
+            </div>
+
+        </div>
+
+        <!-- Card 4 -->
+        <div class="w-[280px] border border-gray-200">
+
+            <div class="relative h-[360px] bg-gray-100 flex justify-center items-center">
+
+                <span class="absolute top-4 left-4 bg-white text-xs px-2 py-1">
+                    BESTSELLER
+                </span>
+
+                <img src="https://owp.klarna.com/product/640x640/3198692216/Tatcha-The-Essence-Healthy-Aging-Firming-Treatment-150ml.jpg?ph=true" class="w-65 hover:scale-105 duration-300">
+            </div>
+
+            <div class="p-4">
+
+                <div class="flex gap-2 flex-wrap mb-3">
+                    <span class="border rounded-full px-3 py-1 text-xs">Full Size</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Gratitude</span>
+                    <span class="border rounded-full px-3 py-1 text-xs">Mini</span>
+                </div>
+
+                <h3 class="text-xl font-semibold">
+                    The Essence
+                </h3>
+
+                <p class="text-gray-600 text-sm mt-2">
+                    Healthy Aging Firming Treatment
+                </p>
+
+                <p class="mt-3 text-lg font-medium">$110</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- section 3 -->
+ <!-- Rice Polish Section -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="grid lg:grid-cols-2 items-center gap-14">
+
+            <!-- Left Image -->
+            <div>
+                <img src="https://tatcha.com/cdn/shop/files/HP-RicePolishGWP-Secondary.jpg?v=1783020868&width=1200"
+                     alt="Rice Polish"
+                     class="w-full h-auto object-cover">
+            </div>
+
+            <!-- Right Content -->
+            <div>
+
+                <h2 class="text-4xl font-serif font-light leading-tight text-gray-900">
+                    Choose The Rice Polish For You
+                </h2>
+
+                <p class="mt-2 text-md text-gray-700 leading-9">
+                    Reveal smooth skin with The Rice Polish of your choice.
+                    Choose a mini with $75+ orders or a full size with
+                    $150+ orders. <span class="font-medium">* Code: RICE26</span>
+                </p>
+
+                <button class="mt-5 bg-black text-white px-10 py-2 rounded-full hover:bg-gray-800 transition duration-300 text-sm">
+                    Shop Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- skin type -->
+
+
+<section class="py-20 bg-white">
+
+    <!-- Heading -->
+    <div class="max-w-7xl mx-auto px-8">
+        <h2 class="text-4xl font-serif font-light mb-12">
+            Shop by Skin Type
+        </h2>
+    </div>
+
+    <!-- Full Width Cards -->
+    <div class="grid grid-cols-4 gap-0">
+
+        <!-- Card 1 -->
+        <div class="relative h-[390px] overflow-hidden group">
+            <img src="https://i.pinimg.com/236x/20/37/75/20377536338fd6648e71963921a7e2ab.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+
+            <button class="absolute bottom-8 left-1/2 -translate-x-1/2 bg-white px-8 py-3 rounded-full">
+                Shop Dry
+            </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="relative h-[390px] overflow-hidden group">
+            <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0q5worwol3zQ8aKOkY4evnAETOipOTYVYowVmT0uljMqatPkM"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+
+            <button class="absolute bottom-8 left-1/2 -translate-x-1/2 bg-white px-8 py-3 rounded-full">
+                Shop Oily
+            </button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="relative h-[390px] overflow-hidden group">
+            <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT78ytnCf03QUKzk-XgAG1n6BOYKYwLnY7dsZWjLpCgCDgDnkXt"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+
+            <button class="absolute bottom-8 left-1/2 -translate-x-1/2 bg-white px-8 py-3 rounded-full">
+                Shop Sensitive
+            </button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="relative h-[390px] overflow-hidden group">
+            <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeo4XQO-iBc5MRqEVMOKrR36X4Yx4UemDWyAo_aeT30qaHKXju"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+
+            <button class="absolute bottom-8 left-1/2 -translate-x-1/2 bg-white px-8 py-3 rounded-full">
+                Shop Mature
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- section 5 -->
+
+
+<section class="py-12 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+            <!-- Card 1 -->
+            <div>
+
+                <img src="https://m.media-amazon.com/images/I/61e3XbGW7JL._AC_UF350,350_QL80_.jpg"
+                     class="w-full h-[280px] object-cover">
+
+                <h2 class="mt-5 text-3xl font-serif leading-tight">
+                    Curate Your Skincare Ritual
+                </h2>
+
+                <p class="mt-3 text-base text-gray-700 leading-7">
+                    Enjoy up to 15% off 4 full sizes of your choice with our set
+                    curator—it's the perfect way to try our new Matcha Foam Cleanse.
+                </p>
+
+                <a href="#" class="inline-block mt-5 text-base underline">
+                    Get Started
+                </a>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div>
+
+                <img src="https://di2ponv0v5otw.cloudfront.net/posts/2026/03/21/69bf2921d8024c3cb7deb8d6/m_69bf293924b20bbb31b38d56.jpg"
+                     class="w-full h-[280px] object-cover">
+
+                <h2 class="mt-5 text-3xl font-serif leading-tight">
+                    Craft a Travel Set to Give or to Keep
+                </h2>
+
+                <p class="mt-3 text-base text-gray-700 leading-7">
+                    Choose 3 minis and receive a travel bag as our gift while supplies last.
+                </p>
+
+                <a href="#" class="inline-block mt-5 text-base underline">
+                    Get Started
+                </a>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div>
+
+                <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAx-g_zfXAez0ALDhsJqVf4f3XD6YNsFyuQuXIQzvE84qonuzC"
+                     class="w-full h-[280px] object-cover">
+
+                <h2 class="mt-5 text-3xl font-serif leading-tight">
+                    Ritual Finder
+                </h2>
+
+                <p class="mt-3 text-base text-gray-700 leading-7">
+                    Learn how and when to integrate the right formulas into your skincare routine.
+                </p>
+
+                <a href="#" class="inline-block mt-5 text-base underline">
+                    Get Started
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- video -->
+
+<section class="relative w-full h-screen overflow-hidden">
+
+    <!-- Background Video -->
+    <video
+        autoplay
+        muted
+        loop
+        playsinline
+        class="absolute inset-0 w-full h-full object-cover">
+        <source src="./145260-786403333_tiny.mp4" type="video/mp4">
+    </video>
+
+    <!-- Dark Overlay -->
+    <div class="absolute inset-0 bg-black/20"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 flex items-center justify-center h-full px-6">
+
+        <div class="max-w-4xl text-center">
+
+            <h2 class="text-white md:text-4xl text-4xl font-serif font-light leading-tight">
+                With high-quality, nutrient-dense ingredients
+                harvested from renowned sources in Japan, our
+                formulas are gentle yet effective.
+            </h2>
+
+            <button
+                class="mt-10 bg-black text-white px-10 py-2 rounded-full hover:bg-gray-800 transition duration-300">
+                Learn More
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- footer -->
+<footer class="bg-[#2d2a2a] text-white">
+
+    <!-- Top Features -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-b border-gray-700">
+
+        <!-- Feature 1 -->
+        <div class="flex flex-col items-center justify-center text-center py-10 border-r border-gray-700 px-6">
+            <p class="text-gray-300 leading-7">
+                Complimentary shipping and returns on U.S. orders
+            </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="flex flex-col items-center justify-center text-center py-10 border-r border-gray-700 px-6">
+            <p class="text-gray-300 leading-7">
+                Complimentary samples with every order
+            </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="flex flex-col items-center justify-center text-center py-10 border-r border-gray-700 px-6">
+            <p class="text-gray-300 leading-7">
+                Made with high-quality ingredients from Japan.
+            </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="flex flex-col items-center justify-center text-center py-10 px-6">
+            <p class="text-gray-300 leading-7">
+                Every purchase supports education equality worldwide.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Middle Section -->
+    <div class="max-w-7xl mx-auto px-10 py-16">
+
+        <div class="grid grid-cols-5 gap-12">
+
+            <!-- Keep in Touch -->
+            <div class="col-span-2">
+
+                <h2 class="text-4xl font-serif font-light mb-6">
+                    Keep in Touch
+                </h2>
+
+                <p class="text-gray-300 text-lg mb-8 max-w-md">
+                    Signup for access to special offers, new products,
+                    tips, and more.
+                </p>
+
+                <div class="flex items-center">
+
+                    <input
+                        type="email"
+                        placeholder="E-mail"
+                        class="w-80 border border-gray-500 rounded-full bg-transparent px-6 py-2 outline-none placeholder-gray-400">
+
+                    <button
+                        class="ml-4 bg-white text-black px-10 py-2 rounded-full hover:bg-gray-200 transition">
+                        Subscribe
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Company -->
+            <div>
+
+                <h3 class="text-lg font-semibold mb-6">
+                    Company
+                </h3>
+
+                <ul class="space-y-4 text-gray-300">
+                    <li><a class="text-sm" href="#">About Us</a></li>
+                    <li><a class="text-sm" href="#">Giving Back</a></li>
+                    <li><a class="text-sm"href="#">Where to Buy</a></li>
+                    <li><a class="text-sm" href="#">Careers</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Help -->
+            <div>
+
+                <h3 class="text-lg font-semibold mb-6">
+                    Help
+                </h3>
+
+                <ul class="space-y-4 text-gray-300">
+                    <li><a class="text-sm" href="#">Help Center</a></li>
+                    <li><a class="text-sm" href="#">Shipping</a></li>
+                    <li><a class="text-sm" href="#">Return Policy</a></li>
+                    <li><a class="text-sm" href="#">Skincare Consultation</a></li>
+                    <li><a class="text-sm" href="#">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Account -->
+            <div class="justify-self-end">
+
+                <h3 class="text-lg font-semibold mb-6">
+                    Account
+                </h3>
+
+                <ul class="space-y-4 text-gray-300">
+                    <li><a class="text-sm" href="#">My Account</a></li>
+                    <li><a class="text-sm" href="#">Refer & Get $20 Off</a></li>
+                    <li><a class="text-sm" href="#">Subscribe & Save</a></li>
+                    <li><a class="text-sm" href="#">Track an Order</a></li>
+                    <li><a class="text-sm" href="#">Start A Return</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="border-t border-gray-700">
+
+        <div class="max-w-7xl mx-auto px-10 py-8 flex items-center justify-between">
+
+            <!-- Country -->
+            <div class="flex items-center space-x-2 text-gray-300">
+                <span>UNITED STATES</span>
+                
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-center">
+
+                <p class="text-gray-300">
+                    © 2026 - Tatcha Powered by Shopify
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
